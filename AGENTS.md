@@ -1,6 +1,6 @@
 # 非防御性写作技能
 
-本仓库包含一个独立的 Agent Skill，名称为 `non-defensive-writing`。写作规范和触发条件见 [SKILL.md](SKILL.md)。
+技能名称为 `non-defensive-writing`。写作规范和触发条件见 [SKILL.md](SKILL.md)。
 
 ## 安装到 agent
 
@@ -11,7 +11,7 @@
 | [Codex](https://developers.openai.com/codex/skills/) | `~/.agents/skills/` | `.agents/skills/` |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | `.claude/skills/` |
 | [GitHub Copilot](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) | `~/.copilot/skills/` | `.github/skills/` |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) | `~/.gemini/skills/` | `.gemini/skills/` |
+| [Antigravity CLI](https://antigravity.google/docs/skills/) | `~/.gemini/config/skills/` | `.agents/skills/` |
 
 在本仓库根目录运行以下命令。将 `parent` 设为所选父目录。项目级安装使用目标项目的绝对路径。
 

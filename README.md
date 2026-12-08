@@ -1,6 +1,6 @@
 # Non-Defensive Writing
 
-非防御性写作技能，尤其为 GPT 等遵循 Darioism 的模型设计。它针对防御型、护栏型、自说自话型、不遵循提示词型和自行扩大工作范围型的写作行为，可能不适合 Gemini 或中国模型。
+本技能旨在尽可能避免 LLM 因防御性合规而影响用户的任务和利益。它尤其为 GPT 等遵循 Darioism 的模型设计，针对防御型、护栏型、自说自话型、不遵循提示词型和自行扩大工作范围型的写作行为。
 
 技能适用于写作、编辑、翻译和对话回复。它要求保留来源的术语与确定程度，直接交付所要求的内容，删除预防性反驳、泛泛的免责声明和未经请求的后续建议。例如，报告一项配置变更时，直接写“请求超时已改为 30 秒。”完整规范和改写示例见 [SKILL.md](SKILL.md)。
 
@@ -13,7 +13,7 @@
 | [Codex](https://developers.openai.com/codex/skills/) | `~/.agents/skills/` | `.agents/skills/` |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | `.claude/skills/` |
 | [GitHub Copilot](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) | `~/.copilot/skills/` | `.github/skills/` |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) | `~/.gemini/skills/` | `.gemini/skills/` |
+| [Antigravity CLI](https://antigravity.google/docs/skills/) | `~/.gemini/config/skills/` | `.agents/skills/` |
 
 在 macOS、Linux 或 Git Bash 中，先把仓库克隆到技能目录之外。以下示例安装给当前用户的 Codex。
 
