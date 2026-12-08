@@ -1,0 +1,7 @@
+interface:
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.png"
+  display_name: "Non-Defensive Writing"
+  short_description: "Remove defensive wording and express facts directly"
+policy:
+  allow_implicit_invocation: true
