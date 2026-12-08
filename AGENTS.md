@@ -1,19 +1,19 @@
-# 非防御性写作技能
+# Non-Defensive Writing
 
-技能名称为 `non-defensive-writing`。写作规范和触发条件见 [SKILL.md](SKILL.md)。
+The skill name is `non-defensive-writing`. See [SKILL.md](SKILL.md) for its writing rules and when to apply them.
 
-## 安装到 agent
+## Install the skill
 
-按目标 agent 和安装范围选择父目录。个人安装使用当前用户的目录，项目安装使用目标项目根目录下的相对路径。
+Choose the parent directory for the target agent and scope. Personal paths are under the current user's home directory. Project paths are relative to the target project's root.
 
-| Agent | 个人安装目录 | 项目安装目录（相对于项目根目录） |
+| Agent | Personal directory | Project directory (relative to the project root) |
 | --- | --- | --- |
 | [Codex](https://developers.openai.com/codex/skills/) | `~/.agents/skills/` | `.agents/skills/` |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | `.claude/skills/` |
 | [GitHub Copilot](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) | `~/.copilot/skills/` | `.github/skills/` |
 | [Antigravity CLI](https://antigravity.google/docs/skills/) | `~/.gemini/config/skills/` | `.agents/skills/` |
 
-在本仓库根目录运行以下命令。将 `parent` 设为所选父目录。项目级安装使用目标项目的绝对路径。
+When installing from GitHub, run `git clone https://github.com/kopigopi/non-defensive-writing.git` and enter the cloned repository. From the repository root, run the commands below with `parent` set to the selected directory. For project installations, use an absolute path into the target project.
 
 ```sh
 parent="$HOME/.agents/skills"
@@ -23,4 +23,4 @@ cp -R SKILL.md agents assets references LICENSE "$dest/"
 test -f "$dest/SKILL.md"
 ```
 
-从远端安装时，先运行 `git clone https://github.com/kopigopi/non-defensive-writing.git` 并进入克隆目录。对于其他支持 Agent Skills 的客户端，将 `parent` 指向该客户端的技能目录。保留 `agents/`、`assets/` 和 `references/` 相对于 `SKILL.md` 的位置，使界面元数据能找到图标、技能正文能找到参考材料。安装后开启新会话，按技能名称调用。
+For other Agent Skills clients, set `parent` to the client's skills directory. Preserve the locations of `agents/`, `assets/`, and `references/` relative to `SKILL.md` so the interface metadata can locate the icon and the skill can link to its references. Start a new session and invoke the skill by name.

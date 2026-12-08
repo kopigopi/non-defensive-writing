@@ -1,21 +1,23 @@
 # Non-Defensive Writing
 
-本技能旨在尽可能避免 LLM 因防御性合规而影响用户的任务和利益。它尤其为 GPT 等遵循 Darioism 的模型设计，针对防御型、护栏型、自说自话型、不遵循提示词型和自行扩大工作范围型的写作行为。
+English · [简体中文](README.zh-CN.md)
 
-技能适用于写作、编辑、翻译和对话回复。它要求保留来源的术语与确定程度，直接交付所要求的内容，删除预防性反驳、泛泛的免责声明和未经请求的后续建议。例如，报告一项配置变更时，直接写“请求超时已改为 30 秒。”完整规范和改写示例见 [SKILL.md](SKILL.md)。
+This skill aims to keep defensive compliance by large language models (LLMs) from interfering with the user's task or interests. It is designed especially for models such as GPT that follow Darioism. It addresses defensive writing, excessive emphasis on guardrails, answering questions of the model's own choosing, disregarding prompts, and expanding the scope of work without being asked.
 
-## 安装
+Use it for writing, editing, translation, and chat replies. The skill calls for preserving the source's terminology and degree of certainty, delivering the requested work directly, and removing preemptive rebuttals, generic disclaimers, and unsolicited suggestions. For example, a configuration update can simply say, “The request timeout is now 30 seconds.” See the [writing rules and revision examples](SKILL.md).
 
-选择正在使用的 agent 和安装范围。个人安装对自己的项目生效，项目安装随指定项目使用。
+## Installation
 
-| Agent | 个人安装目录 | 项目安装目录（相对于项目根目录） |
+Choose your agent and installation scope. A personal installation applies across your projects. A project installation applies within the selected project.
+
+| Agent | Personal directory | Project directory (relative to the project root) |
 | --- | --- | --- |
 | [Codex](https://developers.openai.com/codex/skills/) | `~/.agents/skills/` | `.agents/skills/` |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | `.claude/skills/` |
 | [GitHub Copilot](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) | `~/.copilot/skills/` | `.github/skills/` |
 | [Antigravity CLI](https://antigravity.google/docs/skills/) | `~/.gemini/config/skills/` | `.agents/skills/` |
 
-在 macOS、Linux 或 Git Bash 中，先把仓库克隆到技能目录之外。以下示例安装给当前用户的 Codex。
+On macOS, Linux, or Git Bash, clone the repository outside the skills directory. This example installs the skill for the current user in Codex.
 
 ```sh
 git clone https://github.com/kopigopi/non-defensive-writing.git
@@ -25,10 +27,10 @@ mkdir -p "$dest"
 cp -R SKILL.md agents assets references LICENSE "$dest/"
 ```
 
-使用其他 agent 时，把 `dest` 改为表中对应目录下的 `non-defensive-writing`。项目安装请填写目标项目的绝对路径，例如 `dest="/path/to/project/.claude/skills/non-defensive-writing"`。其他支持 Agent Skills 的客户端可按其文档指定技能目录，保持 `non-defensive-writing/SKILL.md` 这一层级。
+For another agent, set `dest` to its directory from the table followed by `/non-defensive-writing`. For a project installation, use the project's absolute path, for example `dest="/path/to/project/.claude/skills/non-defensive-writing"`. For other Agent Skills clients, use the client's documented skills directory and preserve the `non-defensive-writing/SKILL.md` layout.
 
-打开新的 agent 会话，即可在写作任务中点名使用 `non-defensive-writing`。
+Start a new agent session and request `non-defensive-writing` by name in a writing task.
 
-## 许可证
+## License
 
-[MIT License](LICENSE) © 2026 kopigopi。
+[MIT License](LICENSE) © 2026 kopigopi.
